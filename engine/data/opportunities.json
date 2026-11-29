@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T15:33:17+00:00",
+  "updated_at": "2026-11-29T15:35:24+00:00",
   "candidates": [
     {
       "id": "8da2fcbc970b410f",
@@ -140,6 +140,18 @@
       "theme": "digital products",
       "title": "CA Sales and Use Tax Applies to Digital Products Beginning January 1, 2027 [pdf]",
       "url": "https://cdtfa.ca.gov/formspubs/L1036.pdf",
+      "score": 2,
+      "status": "research_only",
+      "evidence": "HN submission; commercial terms and revenue NOT verified",
+      "next_validation": "Check actual payment mechanics, fees, eligibility, unit economics and acquisition source"
+    },
+    {
+      "id": "81ac675cfd7dba79",
+      "first_seen": "2026-11-29T15:35:23+00:00",
+      "date": "2026-11-29T13:41:56Z",
+      "theme": "digital products",
+      "title": "Show HN: CodeFloe.com for digital sovereignty and digital residency",
+      "url": "https://news.ycombinator.com/item?id=50687808",
       "score": 2,
       "status": "research_only",
       "evidence": "HN submission; commercial terms and revenue NOT verified",
