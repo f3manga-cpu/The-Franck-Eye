@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:52:34+00:00",
+  "updated_at": "2026-12-05T15:39:20+00:00",
   "candidates": [
     {
       "id": "8da2fcbc970b410f",
@@ -164,6 +164,18 @@
       "theme": "payment platform",
       "title": "Show HN: Kinsona – a hotel booking site that shows its cut on every booking",
       "url": "https://kinsona.com/",
+      "score": 1,
+      "status": "research_only",
+      "evidence": "HN submission; commercial terms and revenue NOT verified",
+      "next_validation": "Check actual payment mechanics, fees, eligibility, unit economics and acquisition source"
+    },
+    {
+      "id": "19f15f06a369d7f3",
+      "first_seen": "2026-12-05T15:39:19+00:00",
+      "date": "2026-12-03T15:07:59Z",
+      "theme": "payment platform",
+      "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "url": "https://github.com/gitkb/meta",
       "score": 1,
       "status": "research_only",
       "evidence": "HN submission; commercial terms and revenue NOT verified",
