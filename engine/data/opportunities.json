@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:40:55+00:00",
+  "updated_at": "2026-12-07T19:36:50+00:00",
   "candidates": [
     {
       "id": "8da2fcbc970b410f",
@@ -176,6 +176,18 @@
       "theme": "payment platform",
       "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
       "url": "https://github.com/gitkb/meta",
+      "score": 1,
+      "status": "research_only",
+      "evidence": "HN submission; commercial terms and revenue NOT verified",
+      "next_validation": "Check actual payment mechanics, fees, eligibility, unit economics and acquisition source"
+    },
+    {
+      "id": "8686e67f7153bc65",
+      "first_seen": "2026-12-07T19:36:50+00:00",
+      "date": "2026-12-07T13:56:24Z",
+      "theme": "digital products",
+      "title": "SaaS is not dead. This is what we did for a to-b order",
+      "url": "https://news.ycombinator.com/item?id=50795289",
       "score": 1,
       "status": "research_only",
       "evidence": "HN submission; commercial terms and revenue NOT verified",
