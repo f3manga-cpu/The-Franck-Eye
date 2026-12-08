@@ -1,6 +1,6 @@
 # Revenue harness — independent validation report
 
-Audit run (UTC): 2026-12-07T21:59:46+00:00
+Audit run (UTC): 2026-12-08T20:38:44+00:00
 
 > This is a **public, manually updated operations state**. It has no direct
 > access to Stripe, Gmail, bank balances or delivery confirmations.
