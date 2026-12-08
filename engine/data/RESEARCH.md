@@ -1,6 +1,6 @@
 # Opportunity research queue
 
-Updated (UTC): 2026-12-07T19:36:50+00:00
+Updated (UTC): 2026-12-08T18:29:44+00:00
 
 **These are leads for research, not verified opportunities, income claims or recommendations.**
 
@@ -12,6 +12,7 @@ Updated (UTC): 2026-12-07T19:36:50+00:00
 | 4 | [Show HN: The New Way to Make AI UGC Ads in 2026](https://www.aivideosugc.com/ai-video-generation) | digital products | Verify fees, eligibility, demand |
 | 4 | [Show HN: Kiosk, a first-class AI assistants' intefrace to online services](https://kiosk.tech/) | payment platform | Verify fees, eligibility, demand |
 | 4 | [Why Stripe is not what you need to charge for your AI product (kind of)](https://news.ycombinator.com/item?id=50664246) | payment platform | Verify fees, eligibility, demand |
+| 4 | [Show HN: Free app to master mental math for kids: MathDojo](https://apps.apple.com/us/app/mathdojo/id6820043175) | creator monetization | Verify fees, eligibility, demand |
 | 3 | [Launch HN: Pomerado (YC F26) – Turn any website into an MCP for agents](https://news.ycombinator.com/item?id=50455811) | marketplace launch | Verify fees, eligibility, demand |
 | 3 | [SlashCollect](https://news.ycombinator.com/item?id=50557273) | payment platform | Verify fees, eligibility, demand |
 | 2 | [Addressing EU Cyber Resilience Act](https://news.ycombinator.com/item?id=50157847) | digital products | Verify fees, eligibility, demand |
