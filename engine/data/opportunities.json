@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:29:44+00:00",
+  "updated_at": "2026-12-09T21:02:19+00:00",
   "candidates": [
     {
       "id": "8da2fcbc970b410f",
@@ -20,6 +20,18 @@
       "theme": "creator monetization",
       "title": "Show HN: Cenntre – a creator-first platform for publishing and monetization",
       "url": "https://www.cenntre.com",
+      "score": 7,
+      "status": "research_only",
+      "evidence": "HN submission; commercial terms and revenue NOT verified",
+      "next_validation": "Check actual payment mechanics, fees, eligibility, unit economics and acquisition source"
+    },
+    {
+      "id": "024672a05ad539c4",
+      "first_seen": "2026-12-09T21:02:13+00:00",
+      "date": "2026-12-09T09:57:37Z",
+      "theme": "creator monetization",
+      "title": "Ask HN: Are creator economy startups dead?",
+      "url": "https://news.ycombinator.com/item?id=50820637",
       "score": 7,
       "status": "research_only",
       "evidence": "HN submission; commercial terms and revenue NOT verified",
