@@ -1,6 +1,6 @@
 # Opportunity research queue
 
-Updated (UTC): 2026-12-13T21:40:25+00:00
+Updated (UTC): 2026-12-15T01:47:58+00:00
 
 **These are leads for research, not verified opportunities, income claims or recommendations.**
 
@@ -24,3 +24,4 @@ Updated (UTC): 2026-12-13T21:40:25+00:00
 | 1 | [Show HN: Kinsona – a hotel booking site that shows its cut on every booking](https://kinsona.com/) | payment platform | Verify fees, eligibility, demand |
 | 1 | [Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust](https://github.com/gitkb/meta) | payment platform | Verify fees, eligibility, demand |
 | 1 | [SaaS is not dead. This is what we did for a to-b order](https://news.ycombinator.com/item?id=50795289) | digital products | Verify fees, eligibility, demand |
+| 1 | [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com) | payment platform | Verify fees, eligibility, demand |

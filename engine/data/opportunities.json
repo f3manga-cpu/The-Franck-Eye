@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:40:25+00:00",
+  "updated_at": "2026-12-15T01:47:58+00:00",
   "candidates": [
     {
       "id": "8da2fcbc970b410f",
@@ -212,6 +212,18 @@
       "theme": "digital products",
       "title": "SaaS is not dead. This is what we did for a to-b order",
       "url": "https://news.ycombinator.com/item?id=50795289",
+      "score": 1,
+      "status": "research_only",
+      "evidence": "HN submission; commercial terms and revenue NOT verified",
+      "next_validation": "Check actual payment mechanics, fees, eligibility, unit economics and acquisition source"
+    },
+    {
+      "id": "252b45e91cb0472b",
+      "first_seen": "2026-12-15T01:47:58+00:00",
+      "date": "2026-12-14T15:50:47Z",
+      "theme": "payment platform",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
       "score": 1,
       "status": "research_only",
       "evidence": "HN submission; commercial terms and revenue NOT verified",
