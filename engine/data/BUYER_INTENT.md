@@ -1,33 +1,33 @@
 # Buyer-intent discovery
 
-Run: 2026-12-16T17:36:58.637655+00:00
+Run: 2026-12-17T13:48:34.939466+00:00
 
 **Unverified public research; no paid customer has been established.**
 
 | Score | Open request | Posted budget |
 |---:|---|---|
-| 6 | [Low Handing Fruit Automation](https://github.com/SecureBananaLabs/bug-bounty/issues/743) | $700 |
-| 6 | [[ Bounty $3k  [ Research  Collect and compare AI-generated AGI architecture proposals](https://github.com/aLexzzz430/Cognitive-OS/issues/5) | 000 USD |
-| 6 | [[PAID BOUNTY - $750 Email Threads API](https://github.com/warpspeedopen-source/warpspeed-bounties/issues/4) | $750 |
-| 5 | [Pixel Art Creation with high Creative Thinking](https://github.com/SecureBananaLabs/bug-bounty/issues/80) | $780 |
-| 5 | [[BOUNTY $200 WORKFLOW: n8n + Claude Code — automated weekly dev summary](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5) | $200 |
-| 5 | [[BOUNTY $50 SKILL: Generate a structured CHANGELOG from git history](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) | $50 |
-| 5 | [[BOUNTY $75 TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2) | $75 |
-| 5 | [[BOUNTY WearOS Support [$2340](https://github.com/microg/GmsCore/issues/2843) | $2340 |
-| 5 | [[BOUNTY $100 HOOK: Pre-tool-use hook that blocks destructive bash commands](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3) | $100 |
-| 5 | [[BOUNTY $80 Notifications — 统一通知中心 (Gotify + Apprise)](https://github.com/illbnm/homelab-stack/issues/13) | $80 |
+| 6 | [🎯 Bounty Alert: 11 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1853) | $5000 |
+| 5 | [[BOUNTY $5000 tenstorrent/tt-metal#69121 — [Bounty $5k Multicore FP32 variance and standard deviation for wide tensors on](https://github.com/digitopia376-sketch/bounty-board/issues/36) | $5000 |
 | 5 | [[BOUNTY $3000 zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty [BOUNTY $3000 zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty [Bou](https://github.com/digitopia376-sketch/bounty-board/issues/24) | $3000 |
-| 5 | [[BOUNTY $150 AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4) | $150 |
-| 5 | [[BOUNTY $2000 tenstorrent/tt-metal#65437 — [Bounty $2,000 Restore OpenVLA execution and action correctness](https://github.com/digitopia376-sketch/bounty-board/issues/38) | $2000 |
-| 4 | [💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong](https://github.com/ilhamraduanbis-source/toyol-digital/issues/4) | 200 USD |
-| 3 | [[Bounty answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6664) | Unknown |
-| 3 | [[EASY BOUNTY: 2-3 RTC Find and Report a BoTTube Bug](https://github.com/Scottcjn/rustchain-bounties/issues/1102) | Unknown |
-| 3 | [Permissionless x402 payments and provider settlement](https://github.com/hanzoai/cloud/issues/16) | Unknown |
-| 3 | [[Bounty `pattern powershell` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6713) | Unknown |
-| 3 | [[Bounty `blocked bypassing diagnostic` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6714) | Unknown |
-| 3 | [[Bounty `appropriate shell way` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6715) | Unknown |
-| 3 | [[Bounty `relevant returned search` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6716) | Unknown |
+| 5 | [[BOUNTY $50 SKILL: Generate a structured CHANGELOG from git history](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) | $50 |
+| 5 | [Bug bounty 100 usd to whoever makes my landing page responsive for mobile](https://github.com/iii123iii/Crystal-PDF/issues/3) | 100 usd |
+| 5 | [BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.](https://github.com/flowdriveai/flowpilot/issues/46) | $100 |
+| 4 | [[Hiring Full-Stack Developer — React Native + NestJS — Paid $3-7K](https://github.com/hrahatyesayan-stack/vetpet/issues/1) | $100 |
 | 3 | [CODEX READY REMEDIATION QUEUE](https://github.com/Donh91/Investering-Framework-Archive-v1/issues/643) | 05 USD |
-| 3 | [[Bug bounty PJS signAndSubmitFinalized resolves success when a utility.batch inner call fails (BatchInterrupted event never inspected)](https://github.com/paraspell/xcm-tools/issues/2837) | Unknown |
-| 3 | [🧟 Toyol Radar — calon ganjaran untuk disahkan](https://github.com/ilhamraduanbis-source/toyol-digital/issues/1) | 200 USD |
-| 2 | [🔥 悬赏¥3000：开发团购+外卖实时自动数据监测系统（OpenClaw + Skills）](https://github.com/fengking-li/group-buying-data-monitor/issues/1) | Unknown |
+| 3 | [[bounty Formatter indents top-level code after a quoted opening brace](https://github.com/bad-antics/lateralus-lang/issues/2242) | $10 |
+| 3 | [[bounty Format Document leaves a stray closing parenthesis after a non-BMP character on the final line](https://github.com/bad-antics/lateralus-lang/issues/2244) | $10 |
+| 2 | [[Bounty Add chained transaction validation - Cquisitor](https://github.com/alwaystrueio/devx-bounties/issues/9) | Unknown |
+| 2 | [[Bounty Add regression coverage for faucet top-ups under CI load - Yaci Devkit](https://github.com/alwaystrueio/devx-bounties/issues/10) | Unknown |
+| 2 | [Useful-work receipts and contribution settlement](https://github.com/zoo-apps/papers/issues/15) | Unknown |
+| 2 | [Open decentralized inference network](https://github.com/zoo-apps/papers/issues/12) | Unknown |
+| 2 | [Unified agent execution tracing under one task id (OpenTelemetry GenAI)](https://github.com/hanzoai/cloud/issues/29) | Unknown |
+| 2 | [Community bounty: World-model and continual-learning literature review](https://github.com/hanzoai/research/issues/9) | Unknown |
+| 2 | [[FEATURE Performance + Accessibility Improvement of website](https://github.com/asyncapi/website/issues/3186) | Unknown |
+| 2 | [zkML and zkVM proofs for small models and decisions](https://github.com/hanzoai/engine/issues/68) | Unknown |
+| 2 | [Create a logo for Shipli](https://github.com/prasenjeet-symon/shipli-ai/issues/2) | Unknown |
+| 2 | [Etapa 4: editor visual de mapas dentro del juego](https://github.com/Bitcoindefi/OpenAO/issues/13) | Unknown |
+| 2 | [bounty-watch 2026-12-17: 0 new, 1 resumed, 0 watchlist changes](https://github.com/amirmomeni177/bounty-watch/issues/136) | Unknown |
+| 1 | [Agents A2 · Orchestrate three scoped Workers AI specialists with one optional synthesis](https://github.com/DeFiScoring/website/issues/863) | Unknown |
+| 1 | [feat(benchmark): add MCP-Universe evaluation tasks (232 tasks, 7 domains)](https://github.com/NVIDIA-NeMo/Gym/issues/7601) | Unknown |
+| 1 | [Owner task: Own task hygiene Builds 1 to 4 of epic #4342 (#4343 #4344 #4345 #4347)](https://github.com/igalgerman/oren_study/issues/4483) | Unknown |
+| 1 | [[LIVE Verified NIM bounty board](https://github.com/Saidur-droid/MergeEarn/issues/33) | Unknown |
