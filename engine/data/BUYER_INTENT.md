@@ -1,33 +1,33 @@
 # Buyer-intent discovery
 
-Run: 2026-12-17T19:22:21.981531+00:00
+Run: 2026-12-18T13:25:39.332688+00:00
 
 **Unverified public research; no paid customer has been established.**
 
 | Score | Open request | Posted budget |
 |---:|---|---|
+| 6 | [[ Bounty $3k  [ Research  Collect and compare AI-generated AGI architecture proposals](https://github.com/aLexzzz430/Cognitive-OS/issues/5) | 000 USD |
 | 5 | [Bug bounty 100 usd to whoever makes my landing page responsive for mobile](https://github.com/iii123iii/Crystal-PDF/issues/3) | 100 usd |
-| 5 | [[BOUNTY $50 SKILL: Generate a structured CHANGELOG from git history](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) | $50 |
+| 5 | [[BOUNTY $100 HOOK: Pre-tool-use hook that blocks destructive bash commands](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3) | $100 |
+| 5 | [[BOUNTY $200 WORKFLOW: n8n + Claude Code — automated weekly dev summary](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5) | $200 |
 | 5 | [[BOUNTY $150 AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4) | $150 |
-| 5 | [[BOUNTY $50 zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty [BOUNTY $50 NoFxAiOS/nofx#1575 — [BOUNTY[Docs Configuration Guide (E](https://github.com/saidanihocine063-lab/floky-board/issues/56) | $50 |
-| 4 | [Dazl launch tracker · release blockers, PR decisions and first customer](https://github.com/gagan114662/dazl/issues/2259) | $49 |
-| 3 | [[Bounty `native there` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6787) | Unknown |
-| 3 | [[bounty Formatter inserts blank lines between doc comments, annotations and functions](https://github.com/bad-antics/lateralus-lang/issues/2277) | $10 |
-| 3 | [[demand high-priority 2026-12-17T19:14](https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1323) | $50 |
-| 3 | [Grant Application - Zcash India 2027](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/664) | $50,00 |
-| 2 | [Useful-work receipts and contribution settlement](https://github.com/zoo-apps/papers/issues/15) | Unknown |
-| 2 | [Open decentralized inference network](https://github.com/zoo-apps/papers/issues/12) | Unknown |
-| 2 | [Unified agent execution tracing under one task id (OpenTelemetry GenAI)](https://github.com/hanzoai/cloud/issues/29) | Unknown |
-| 2 | [Community bounty: World-model and continual-learning literature review](https://github.com/hanzoai/research/issues/9) | Unknown |
-| 2 | [[FEATURE Performance + Accessibility Improvement of website](https://github.com/asyncapi/website/issues/3186) | Unknown |
-| 2 | [zkML and zkVM proofs for small models and decisions](https://github.com/hanzoai/engine/issues/68) | Unknown |
-| 2 | [Etapa 4: editor visual de mapas dentro del juego](https://github.com/Bitcoindefi/OpenAO/issues/13) | Unknown |
-| 2 | [Community bounty: Persistent local belief graphs and multimodal event evaluation](https://github.com/hanzoai/research/issues/6) | Unknown |
-| 2 | [[BOUNTY Suggestion #1378](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470) | Unknown |
-| 2 | [🌓 Dark/Light Theme Toggle — 200 LTD Bounty](https://github.com/INDIGOAZUL/la-tanda-web/issues/84) | Unknown |
-| 2 | [📲 Mobile Push Notification UX — 250 LTD Bounty](https://github.com/INDIGOAZUL/la-tanda-web/issues/87) | Unknown |
-| 2 | [🔭 Chain Explorer Enhancements — 200 LTD Bounty](https://github.com/INDIGOAZUL/la-tanda-web/issues/89) | Unknown |
-| 2 | [Create a logo for Shipli](https://github.com/prasenjeet-symon/shipli-ai/issues/2) | Unknown |
-| 1 | [[EXECUTOR-DEV Recruiting freelance developers: paid micro-tasks with acceptance tests](https://github.com/shaodi2026/shaodi-landing/issues/5) | Unknown |
-| 1 | [Autonomous roadmap: seated motion, 3D character, and first playable game](https://github.com/serikmargulan945-gif/stickman-motion/issues/1) | Unknown |
-| 1 | [Build governed external collaboration and provider-routing protocol](https://github.com/abdallhfares236-dotcom/geolink-ai3/issues/9) | Unknown |
+| 5 | [[BOUNTY $50 SKILL: Generate a structured CHANGELOG from git history](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) | $50 |
+| 5 | [[$25 BOUNTY [Python Add independent log parser fixtures](https://github.com/weilixiong/TentOfTrials/issues/5) | $25 |
+| 5 | [New in-scope 2026-12-18: 1 program(s) added targets](https://github.com/amirmomeni177/bounty-watch/issues/139) | $7500 |
+| 5 | [[BOUNTY $50 zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty [BOUNTY $50 NoFxAiOS/nofx#1578 — [BOUNTY CLAIM Proposal: weight Go pa](https://github.com/Directcode2/floky-board/issues/75) | $50 |
+| 5 | [[BOUNTY $50 zhangjiayang6835-cyber/bounty-plaza#4514 — [Bounty [BOUNTY $50 digitopia376-sketch/bounty-board#73 — [BOUNTY $50 NoFxAiO](https://github.com/Directcode2/floky-board/issues/76) | $50 |
+| 5 | [[BOUNTY $50 digitopia376-sketch/bounty-board#73 — [BOUNTY $50 NoFxAiOS/nofx#1578 — [BOUNTY CLAIM Proposal: weight Go package cov](https://github.com/Directcode2/floky-board/issues/77) | $50 |
+| 5 | [[BOUNTY $5000 zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty [BOUNTY $5000 dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New](https://github.com/Directcode2/floky-board/issues/78) | $5000 |
+| 5 | [[BOUNTY $5000 zhangjiayang6835-cyber/bounty-plaza#4501 — [Bounty [BOUNTY $5000 digitopia376-sketch/bounty-board#69 — [BOUNTY $5000 dev](https://github.com/Directcode2/floky-board/issues/79) | $5000 |
+| 5 | [[BOUNTY $50 zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty [BOUNTY $50 NoFxAiOS/nofx#1575 — [BOUNTY[Docs Configuration Guide (E](https://github.com/Directcode2/floky-board/issues/80) | $50 |
+| 5 | [[BOUNTY $50 zhangjiayang6835-cyber/bounty-plaza#4499 — [Bounty [BOUNTY $50 digitopia376-sketch/bounty-board#70 — [BOUNTY $50 NoFxAiO](https://github.com/Directcode2/floky-board/issues/81) | $50 |
+| 5 | [[BOUNTY $430 zhangjiayang6835-cyber/bounty-plaza#4497 — [Bounty [BOUNTY $430 digitopia376-sketch/bounty-board#71 — [BOUNTY $430 adity](https://github.com/Directcode2/floky-board/issues/82) | $430 |
+| 5 | [[BOUNTY $430 zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty [BOUNTY $430 adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-1](https://github.com/Directcode2/floky-board/issues/83) | $430 |
+| 5 | [[BOUNTY $50 digitopia376-sketch/bounty-board#70 — [BOUNTY $50 NoFxAiOS/nofx#1575 — [BOUNTY[Docs Configuration Guide (EN + zh-CN](https://github.com/Directcode2/floky-board/issues/84) | $50 |
+| 5 | [[BOUNTY $300 zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty [BOUNTY $300 bad-antics/lateralus-lang#2089 — [bounty wasm-playground](https://github.com/Directcode2/floky-board/issues/85) | $300 |
+| 5 | [[BOUNTY $200 zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty [BOUNTY $200 bad-antics/lateralus-lang#2074 — [bounty playground-gall](https://github.com/Directcode2/floky-board/issues/86) | $200 |
+| 5 | [[BOUNTY $300 zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty [BOUNTY $300 bad-antics/lateralus-lang#2075 — [bounty lsp-hover-signa](https://github.com/Directcode2/floky-board/issues/87) | $300 |
+| 5 | [[BOUNTY $150 zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty [BOUNTY $150 bad-antics/lateralus-lang#2073 — [bounty rosetta-20](https://github.com/Directcode2/floky-board/issues/88) | $150 |
+| 5 | [[BOUNTY $200 zhangjiayang6835-cyber/bounty-plaza#4485 — [Bounty [BOUNTY $200 digitopia376-sketch/bounty-board#64 — [BOUNTY $200 bad-a](https://github.com/Directcode2/floky-board/issues/89) | $200 |
+| 5 | [[BOUNTY $150 zhangjiayang6835-cyber/bounty-plaza#4486 — [Bounty [BOUNTY $150 digitopia376-sketch/bounty-board#65 — [BOUNTY $150 bad-a](https://github.com/Directcode2/floky-board/issues/90) | $150 |
+| 5 | [[BOUNTY $300 zhangjiayang6835-cyber/bounty-plaza#4484 — [Bounty [BOUNTY $300 digitopia376-sketch/bounty-board#63 — [BOUNTY $300 bad-a](https://github.com/Directcode2/floky-board/issues/91) | $300 |
