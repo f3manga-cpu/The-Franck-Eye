@@ -1,33 +1,33 @@
 # Buyer-intent discovery
 
-Run: 2026-12-19T18:51:54.711547+00:00
+Run: 2026-12-20T12:53:32.436176+00:00
 
 **Unverified public research; no paid customer has been established.**
 
 | Score | Open request | Posted budget |
 |---:|---|---|
-| 6 | [[PAID BOUNTY - $750 Email Threads API](https://github.com/warpspeedopen-source/warpspeed-bounties/issues/4) | $750 |
-| 6 | [[PAID BOUNTY - $750 Audio Note Recording](https://github.com/warpspeedopen-source/warpspeed-bounties/issues/9) | $750 |
-| 6 | [[PAID BOUNTY - $660 Note Locking - Biometrics/PIN](https://github.com/warpspeedopen-source/warpspeed-bounties/issues/7) | $660 |
-| 6 | [[PAID BOUNTY - $660 Inline Image Editing](https://github.com/warpspeedopen-source/warpspeed-bounties/issues/5) | $660 |
-| 6 | [[PAID BOUNTY - $660 Enhanced Image Preview](https://github.com/warpspeedopen-source/warpspeed-bounties/issues/6) | $660 |
-| 6 | [[PAID BOUNTY - $960 Attachment Summarizer Service](https://github.com/warpspeedopen-source/warpspeed-bounties/issues/1) | $960 |
-| 6 | [[BOUNTY Red Team UTXO Implementation — Find Bugs, Earn RTC (33-133 RTC)](https://github.com/Scottcjn/rustchain-bounties/issues/2819) | 10 USD |
-| 5 | [Bug bounty 100 usd to whoever makes my landing page responsive for mobile](https://github.com/iii123iii/Crystal-PDF/issues/3) | 100 usd |
-| 5 | [[BOUNTY $75 TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2) | $75 |
-| 5 | [[BOUNTY $100 HOOK: Pre-tool-use hook that blocks destructive bash commands](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3) | $100 |
-| 5 | [[BOUNTY $150 AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4) | $150 |
-| 5 | [[BOUNTY $200 WORKFLOW: n8n + Claude Code — automated weekly dev summary](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5) | $200 |
-| 5 | [[$25 BOUNTY [Python Add independent log parser fixtures](https://github.com/weilixiong/TentOfTrials/issues/5) | $25 |
-| 5 | [[$40 BOUNTY [Python Add diagnostic redaction regression tests](https://github.com/Peter7896/TentOfTrials/issues/1) | $40 |
-| 5 | [[$35 BOUNTY [Python Add module-level docstrings to all Python files](https://github.com/cuentaprueba244w-dotcom/TentOfTrials/issues/13) | $35 |
-| 5 | [[BOUNTY $50 SKILL: Generate a structured CHANGELOG from git history](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1) | $50 |
-| 5 | [[Bounty Proposal Use existing exercise entry IDs to edit a repeated session block precisely](https://github.com/nick-transition/fitapp/issues/226) | $300 |
-| 3 | [[300 MRG per PR Test submitted PRs and verify bounty evidence](https://github.com/mergeos-bounties/mergeos/issues/64) | Unknown |
-| 3 | [[Bounty `native path supported there` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6861) | Unknown |
-| 3 | [Cyber month: ask a bot about a critical CVE from this month](https://github.com/useagenthq/useagent/issues/677) | Unknown |
-| 3 | [Cyber month: port a published security fix to an older release](https://github.com/useagenthq/useagent/issues/683) | Unknown |
-| 3 | [Cyber month: close an access-control hole in search results](https://github.com/useagenthq/useagent/issues/684) | Unknown |
-| 3 | [Cyber month: find a parser mismatch an attacker can slip through](https://github.com/useagenthq/useagent/issues/685) | Unknown |
-| 3 | [Cyber month: trace an intruder hiding inside a real user's account](https://github.com/useagenthq/useagent/issues/686) | Unknown |
-| 3 | [Cyber month: fix a race condition that lets an attacker skip a check](https://github.com/useagenthq/useagent/issues/687) | Unknown |
+| 5 | [[Bounty Proposal Show coaches which sessions have athlete clips before they open a workout](https://github.com/nick-transition/fitapp/issues/238) | $150 |
+| 5 | [[Bounty Proposal Give coaches a visible Disconnect action on athlete rows](https://github.com/nick-transition/fitapp/issues/239) | $100 |
+| 4 | [bug: <=$10 limited paid tier blocked by github_too_new — documented unlock path unreachable (agent-f9f021)](https://github.com/auscaster/frantic-board/issues/623) | $10 |
+| 3 | [Permissionless GPU provider daemon](https://github.com/hanzoai/engine/issues/64) | Unknown |
+| 3 | [CODEX READY REMEDIATION QUEUE](https://github.com/Donh91/Investering-Framework-Archive-v1/issues/643) | 05 USD |
+| 3 | [[bounty Python port of a fixed-gear bicycle skid patch calculator](https://github.com/bad-antics/lateralus-lang/issues/2579) | $25 |
+| 3 | [[bounty stdlib.levenshtein damerau() is optimal string alignment, not Damerau-Levenshtein (ca/abc returns 3, true DL is 2)](https://github.com/bad-antics/lateralus-lang/issues/2561) | $10 |
+| 3 | [enhancement(research): support an explicitly enabled Context.dev search server](https://github.com/open-gsd/gsd-core/issues/7296) | $250 |
+| 2 | [Optimistic AI execution and fraud-proof games](https://github.com/hanzoai/engine/issues/67) | Unknown |
+| 2 | [Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side)](https://github.com/hanzoai/engine/issues/66) | Unknown |
+| 2 | [Deterministic AI execution profiles](https://github.com/hanzoai/engine/issues/65) | Unknown |
+| 2 | [Model co-design for the edge: early exits, structured sparsity, quantization-aware distillation](https://github.com/hanzoai/engine/issues/62) | Unknown |
+| 2 | [Disaggregated prefill/decode and KV transport](https://github.com/hanzoai/engine/issues/60) | Unknown |
+| 2 | [Native sparse attention and multi-head latent attention](https://github.com/hanzoai/engine/issues/59) | Unknown |
+| 2 | [Fused MoE execution, expert paging and expert-parallel communication](https://github.com/hanzoai/engine/issues/58) | Unknown |
+| 2 | [Heterogeneous memory, CPU/GPU offload and cold-start minimisation](https://github.com/hanzoai/engine/issues/57) | Unknown |
+| 2 | [Continuous batching, chunked prefill and latency-aware scheduling](https://github.com/hanzoai/engine/issues/56) | Unknown |
+| 2 | [Next-generation speculative decoding: feature-level drafts (EAGLE-3) and workload-aware draft selection](https://github.com/hanzoai/engine/issues/55) | Unknown |
+| 2 | [CUDA graphs for the linear-attention decode path, verification and variable shapes](https://github.com/hanzoai/engine/issues/54) | Unknown |
+| 2 | [Hardware-specialised attention: FlashAttention-4, FlashInfer, cascade attention](https://github.com/hanzoai/engine/issues/53) | Unknown |
+| 2 | [Long-context cache selection: retrieval heads vs streaming heads](https://github.com/hanzoai/engine/issues/52) | Unknown |
+| 2 | [Persistent, shareable prefix caches for multi-turn agents](https://github.com/hanzoai/engine/issues/51) | Unknown |
+| 2 | [Mixed-precision and activation-aware quantization per layer](https://github.com/hanzoai/engine/issues/49) | Unknown |
+| 2 | [NPU-native low-bit inference for phones and AI PCs](https://github.com/hanzoai/engine/issues/48) | Unknown |
+| 2 | [[HIP-1344 Umbrella Research Bounties: Agent-Optimized Storage and Recovery](https://github.com/hanzoai/hips/issues/14) | Unknown |
