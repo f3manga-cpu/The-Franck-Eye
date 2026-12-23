@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:03:35+00:00",
+  "updated_at": "2026-12-23T13:51:00+00:00",
   "candidates": [
     {
       "id": "8da2fcbc970b410f",
@@ -44,6 +44,18 @@
       "theme": "marketplace launch",
       "title": "IKEA launches UK and Ireland marketplace to buy and sell second-hand furniture",
       "url": "https://www.dezeen.com/2026/10/07/ikea-uk-ireland-marketplace-buy-sell-second-hand-furniture/",
+      "score": 5,
+      "status": "research_only",
+      "evidence": "HN submission; commercial terms and revenue NOT verified",
+      "next_validation": "Check actual payment mechanics, fees, eligibility, unit economics and acquisition source"
+    },
+    {
+      "id": "99f9c29022be854c",
+      "first_seen": "2026-12-23T13:50:57+00:00",
+      "date": "2026-12-22T20:01:31Z",
+      "theme": "payment platform",
+      "title": "Show HN: I helped build a ChatGPT plugin that runs your Whop business",
+      "url": "https://chatgpt.com/plugins/whop",
       "score": 5,
       "status": "research_only",
       "evidence": "HN submission; commercial terms and revenue NOT verified",
