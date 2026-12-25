@@ -1,33 +1,33 @@
 # Buyer-intent discovery
 
-Run: 2026-12-24T20:16:56.286779+00:00
+Run: 2026-12-25T14:19:23.994019+00:00
 
 **Unverified public research; no paid customer has been established.**
 
 | Score | Open request | Posted budget |
 |---:|---|---|
 | 6 | [Bounty: end-to-end test copperhead create (brief → clean full run) + findings report](https://github.com/copperheadhq/copperhead/issues/66) | $50 |
-| 6 | [[BOUNTY Red Team UTXO Implementation — Find Bugs, Earn RTC (33-133 RTC)](https://github.com/Scottcjn/rustchain-bounties/issues/2819) | 10 USD |
-| 5 | [Cargo Package Management Integration $300](https://github.com/Spectral-Finance/lux/issues/100) | $300 |
-| 5 | [LLM Provider Abstraction Layer $600](https://github.com/Spectral-Finance/lux/issues/99) | $600 |
-| 5 | [Local Model Support via Ollama $400](https://github.com/Spectral-Finance/lux/issues/96) | $400 |
-| 5 | [Rust Component Definition Support $500](https://github.com/Spectral-Finance/lux/issues/103) | $500 |
-| 5 | [Rust Core Integration Setup $500](https://github.com/Spectral-Finance/lux/issues/94) | $500 |
-| 5 | [[BOUNTY $75 TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/2) | $75 |
 | 5 | [Rust Testing Framework Integration $350](https://github.com/Spectral-Finance/lux/issues/102) | $350 |
 | 5 | [Rust Type System and Serialization $450](https://github.com/Spectral-Finance/lux/issues/101) | $450 |
-| 4 | [💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong](https://github.com/ilhamraduanbis-source/toyol-digital/issues/4) | 200 USD |
-| 4 | [RSI station 4: Agents finish](https://github.com/LedgersLabAI/ledgerslab/issues/261) | $30 |
-| 4 | [[BOUNTY[Docs Arabic README (README.ar.md) - US$100 proposal](https://github.com/firecrawl/firecrawl/issues/6601) | $100 |
+| 5 | [[BOUNTY $3000 zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty [BOUNTY $3000 zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty [Bou](https://github.com/Bx1-dev/bounty-board/issues/24) | $3000 |
+| 5 | [Bug bounty 100 usd to whoever makes my landing page responsive for mobile](https://github.com/iii123iii/Crystal-PDF/issues/3) | 100 usd |
+| 5 | [[BOUNTY $200 WORKFLOW: n8n + Claude Code — automated weekly dev summary](https://github.com/claude-builders-bounty/claude-builders-bounty/issues/5) | $200 |
+| 4 | [💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong](https://github.com/ilhamraduanbis-source/toyol-digital/issues/4) | $200 |
+| 4 | [[Bounty Proposal $100 Python example: extract structured product data to CSV with Firecrawl](https://github.com/firecrawl/firecrawl/issues/6660) | $100 |
+| 4 | [PLAN-27: the pilot bar - [L lead and [K on Kris's machine, [O1 and [O2 on Ofir's: data safety, seeing trouble, rollback, holiday closure, papers for the lawyer](https://github.com/yanivkrispel-cyber/Tempo/issues/746) | $10 |
 | 3 | [CODEX READY REMEDIATION QUEUE](https://github.com/Donh91/Investering-Framework-Archive-v1/issues/643) | 05 USD |
-| 2 | [Telegram Message Processing ($2,000)](https://github.com/Spectral-Finance/lux/issues/63) | Unknown |
-| 2 | [List the skills guides in the Shipyard README](https://github.com/riverside-pirates/shipyard/issues/23) | Unknown |
-| 2 | [Create a logo for Shipli](https://github.com/prasenjeet-symon/shipli-ai/issues/2) | Unknown |
-| 2 | [Compiled grammar masks for constrained generation (XGrammar)](https://github.com/hanzoai/engine/issues/89) | Unknown |
-| 2 | [Open protocol governance, treasury and forkability](https://github.com/hanzoai/cloud/issues/19) | Unknown |
-| 2 | [[BOUNTY: 20 RTC BoTTube CI jobs hang to a 15-minute timeout and blame the contributor](https://github.com/Scottcjn/rustchain-bounties/issues/16472) | Unknown |
+| 3 | [[BOUNTY[Docs Arabic SELF_HOST.ar.md + CONTRIBUTING.ar.md — US$100 proposal](https://github.com/firecrawl/firecrawl/issues/6630) | $100 |
+| 3 | [Claim request for Yosys bounty 4 (sim support for $fa and 4-input gates)](https://github.com/Silimate/bounties/issues/16) | $50 |
+| 3 | [[roadmap Institutional security, delegated policy signers & pre-v1.0 trust moat](https://github.com/irfndi/prism-liquidity-agent/issues/551) | $100 |
 | 2 | [Make ErgoNodeViewHolder and its callers responsive](https://github.com/ergoplatform/ergo/issues/1588) | Unknown |
 | 2 | [[Bounty Request sponsorship for an unsigned payment - UTxOS](https://github.com/alwaystrueio/devx-bounties/issues/16) | Unknown |
-| 2 | [[Standing[Good first issue[$0 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Ikalus1988/MisakaNet/issues/6972) | Unknown |
-| 2 | [[Standing[Good first issue[$0 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Ikalus1988/MisakaNet/issues/6971) | Unknown |
 | 2 | [[Bounty Export usable CIP-57 redeemer schemas - OpShin](https://github.com/alwaystrueio/devx-bounties/issues/13) | Unknown |
+| 2 | [[Bounty Support both CIP-57 list schema forms - Scalus](https://github.com/alwaystrueio/devx-bounties/issues/14) | Unknown |
+| 2 | [[Bounty Preserve named tokens when filtering by SDK units - Evolution SDK](https://github.com/alwaystrueio/devx-bounties/issues/15) | Unknown |
+| 2 | [[Bounty Clean up TypeScript query listeners on disconnect - Ogmios](https://github.com/alwaystrueio/devx-bounties/issues/22) | Unknown |
+| 2 | [Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side)](https://github.com/hanzoai/engine/issues/66) | Unknown |
+| 2 | [Long-context cache selection: retrieval heads vs streaming heads](https://github.com/hanzoai/engine/issues/52) | Unknown |
+| 2 | [[Bounty Preview sponsorship changes before signing - UTxOS](https://github.com/alwaystrueio/devx-bounties/issues/30) | Unknown |
+| 2 | [[Bounty Preview effective listeners and detect deployment conflicts - Dolos](https://github.com/alwaystrueio/devx-bounties/issues/31) | Unknown |
+| 2 | [[Bounty Compare validator releases against saved spends - OpShin](https://github.com/alwaystrueio/devx-bounties/issues/32) | Unknown |
+| 2 | [[Bounty Run an external blueprint in the Scalus emulator - Scalus](https://github.com/alwaystrueio/devx-bounties/issues/33) | Unknown |
