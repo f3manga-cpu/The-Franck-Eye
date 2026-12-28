@@ -1,6 +1,6 @@
 # Opportunity research queue
 
-Updated (UTC): 2026-12-27T13:20:20+00:00
+Updated (UTC): 2026-12-28T16:41:53+00:00
 
 **These are leads for research, not verified opportunities, income claims or recommendations.**
 
