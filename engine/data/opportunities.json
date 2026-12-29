@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:41:53+00:00",
+  "updated_at": "2026-12-29T15:03:05+00:00",
   "candidates": [
     {
       "id": "8da2fcbc970b410f",
@@ -260,6 +260,18 @@
       "theme": "payment platform",
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://news.ycombinator.com/item?id=50891739",
+      "score": 1,
+      "status": "research_only",
+      "evidence": "HN submission; commercial terms and revenue NOT verified",
+      "next_validation": "Check actual payment mechanics, fees, eligibility, unit economics and acquisition source"
+    },
+    {
+      "id": "44ef36dedfcafc03",
+      "first_seen": "2026-12-29T15:03:02+00:00",
+      "date": "2026-12-28T17:28:31Z",
+      "theme": "digital products",
+      "title": "Ask HN: Are your customers using AI in ways you didn't expect?",
+      "url": "https://news.ycombinator.com/item?id=51090867",
       "score": 1,
       "status": "research_only",
       "evidence": "HN submission; commercial terms and revenue NOT verified",
